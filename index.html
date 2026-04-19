@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shyam Sweets – Authentic Indian Mithai, Bhubaneswar</title>
+  <meta name="description" content="Shyam Sweets – Fresh Indian mithai made daily in Bhubaneswar, Odisha. Order Kaju Katli, Rasgulla, Chhena Poda & more online." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo"><span>🪔</span> Shyam Sweets</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"    class="nav-link">Home</a></li>
+      <li><a href="#menu"    class="nav-link">Menu</a></li>
+      <li><a href="#about"   class="nav-link">About</a></li>
+      <li><a href="#order"   class="nav-link">Order</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn" title="View Cart">
+        🛒 Cart <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ CART DRAWER ══ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Cart">
+    <div class="cart-head">
+      <h3>🛒 Your Cart</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty-msg">
+        <p>🍬</p>
+        <p>Your cart is empty.<br/>Add items from the menu!</p>
+      </div>
+    </div>
+    <div class="cart-foot" id="cartFoot" style="display:none">
+      <div class="cart-total-row">
+        <span>Estimated Total</span>
+        <strong id="cartTotalAmt">₹0</strong>
+      </div>
+      <a href="#order" class="btn btn-primary btn-full" id="proceedBtn">Proceed to Order ➜</a>
+    </div>
+  </aside>
+
+  <!-- ══ HERO ══ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="mandala m1"></div>
+      <div class="mandala m2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eye fade-in">🪔 Est. 1985 · Bhubaneswar, Odisha</p>
+      <h1 class="hero-title fade-in d1">
+        Sweetness<br /><em>Crafted With<br />Tradition</em>
+      </h1>
+      <p class="hero-sub fade-in d2">
+        Authentic Indian mithai made fresh every morning using age-old recipes passed down through generations.
+      </p>
+      <div class="hero-actions fade-in d3">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#order" class="btn btn-ghost">Order Online</a>
+      </div>
+      <div class="hero-badges fade-in d3">
+        <span class="badge">🌿 No Preservatives</span>
+        <span class="badge">🥛 Pure Ghee</span>
+        <span class="badge">📦 Made Fresh Daily</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE ══ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🍬 Kaju Katli &nbsp;·&nbsp; Gulab Jamun &nbsp;·&nbsp; Rasgulla &nbsp;·&nbsp; Besan Ladoo &nbsp;·&nbsp; Milk Barfi &nbsp;·&nbsp; Peda &nbsp;·&nbsp; Chhena Poda &nbsp;·&nbsp; Jalebi &nbsp;·&nbsp; Halwa &nbsp;·&nbsp; Rasmalai &nbsp;·&nbsp; Pista Barfi &nbsp;·&nbsp; Motichoor Ladoo &nbsp;·&nbsp;</span>
+      <span>🍬 Kaju Katli &nbsp;·&nbsp; Gulab Jamun &nbsp;·&nbsp; Rasgulla &nbsp;·&nbsp; Besan Ladoo &nbsp;·&nbsp; Milk Barfi &nbsp;·&nbsp; Peda &nbsp;·&nbsp; Chhena Poda &nbsp;·&nbsp; Jalebi &nbsp;·&nbsp; Halwa &nbsp;·&nbsp; Rasmalai &nbsp;·&nbsp; Pista Barfi &nbsp;·&nbsp; Motichoor Ladoo &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══ MENU ══ -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Menu</p>
+        <h2 class="sec-title">Freshly Made <em>Every Day</em></h2>
+        <p class="sec-sub">Click <strong>Add to Cart</strong> on any item, then go to Order to checkout</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="ftab active" data-filter="all">All</button>
+        <button class="ftab" data-filter="milk">Milk Based</button>
+        <button class="ftab" data-filter="dry">Dry Sweets</button>
+        <button class="ftab" data-filter="fried">Fried &amp; Syrup</button>
+        <button class="ftab" data-filter="special">Odisha Special</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-frame">
+          <div class="about-placeholder"><span>🪔</span><p>Since 1985</p></div>
+          <div class="about-badge">40+ Years of Tradition</div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">Our Story</p>
+        <h2 class="sec-title">Where Every Sweet <em>Tells a Story</em></h2>
+        <p>Shyam Sweets was founded in 1985 by Shri Ram Prasad Sharma with a simple belief — great sweets begin with pure ingredients and honest craftsmanship. What started as a small halwai shop has grown into Bhubaneswar's most beloved mithai destination.</p>
+        <p>We use no artificial preservatives. Every batch of Chhena Poda, every tray of Kaju Katli, and every Rasgulla is prepared fresh each morning in traditional copper vessels with pure cow ghee.</p>
+        <div class="stats-row">
+          <div class="stat"><span class="snum" data-target="40">0</span><span class="sunit">+</span><span class="slabel">Years</span></div>
+          <div class="stat"><span class="snum" data-target="60">0</span><span class="sunit">+</span><span class="slabel">Varieties</span></div>
+          <div class="stat"><span class="snum" data-target="500">0</span><span class="sunit">+</span><span class="slabel">Customers/Day</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ORDER ══ -->
+  <section id="order" class="section order-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Place Your Order</p>
+        <h2 class="sec-title">Order Online, <em>Pick Up Fresh</em></h2>
+      </div>
+      <div class="order-layout">
+
+        <!-- Cart Summary Card -->
+        <div class="order-summary reveal">
+          <h3>🛒 Cart Summary</h3>
+          <div id="summaryList" class="summary-list">
+            <p class="empty-msg">No items yet — <a href="#menu">browse the menu!</a></p>
+          </div>
+          <div class="summary-total" id="summaryTotalRow" style="display:none">
+            <span>Estimated Total:</span>
+            <strong id="summaryTotalAmt">₹0</strong>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="order-form-card reveal">
+          <form id="orderForm" novalidate>
+            <div class="frow">
+              <div class="fgroup">
+                <label for="oName">Your Name *</label>
+                <input type="text" id="oName" placeholder="Ramesh Kumar" required />
+              </div>
+              <div class="fgroup">
+                <label for="oPhone">Phone Number *</label>
+                <input type="tel" id="oPhone" placeholder="9876543210" maxlength="10" required />
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fgroup">
+                <label for="oDate">Pickup Date *</label>
+                <input type="date" id="oDate" required />
+              </div>
+              <div class="fgroup">
+                <label for="oTime">Preferred Time</label>
+                <select id="oTime">
+                  <option>Morning (8 AM – 12 PM)</option>
+                  <option>Afternoon (12 PM – 4 PM)</option>
+                  <option>Evening (4 PM – 9 PM)</option>
+                </select>
+              </div>
+            </div>
+            <div class="fgroup">
+              <label for="oNote">Special Instructions</label>
+              <textarea id="oNote" rows="3" placeholder="E.g. sugar-free, gift wrap, extra meetha…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">✅ Confirm My Order</button>
+            <p class="fnote">We'll call you shortly to confirm &amp; discuss advance payment if needed.</p>
+          </form>
+          <div id="orderSuccess" style="display:none" class="success-box">
+            <div class="success-icon">🎉</div>
+            <h3>Order Placed!</h3>
+            <p id="successMsg"></p>
+            <button class="btn btn-ghost" id="orderAgain">Place Another Order</button>
+          </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="how-it-works reveal">
+          <h3>📦 How It Works</h3>
+          <ol>
+            <li>Add items to cart from the menu</li>
+            <li>Fill your name, phone &amp; pickup date</li>
+            <li>We'll call to confirm your order</li>
+            <li>Visit our shop on your pickup day</li>
+            <li>Take home fresh mithai! 🎉</li>
+          </ol>
+          <div class="info-note">
+            <strong>⏰ Order Timings</strong><br/>
+            Daily 8 AM – 8 PM<br/>
+            Min. order: 500 g
+          </div>
+          <div class="info-note">
+            <strong>📞 Quick Order by Phone</strong><br/>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Find Us</p>
+        <h2 class="sec-title">Come Visit <em>Our Shop</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="ccard reveal"><div class="cc-icon">📍</div><h4>Address</h4><p>Shop No. 12, Unit-4 Market<br/>Bhubaneswar, Odisha – 751001</p></div>
+          <div class="ccard reveal"><div class="cc-icon">📞</div><h4>Phone</h4><p><a href="tel:+919876543210">+91 98765 43210</a><br/><a href="tel:+916742345678">0674-234-5678</a></p></div>
+          <div class="ccard reveal"><div class="cc-icon">🕐</div><h4>Shop Hours</h4><p>Mon–Sat: 8 AM – 9 PM<br/>Sunday: 8 AM – 2 PM</p></div>
+          <div class="ccard reveal"><div class="cc-icon">📧</div><h4>Email</h4><p><a href="mailto:info@shyamsweets.in">info@shyamsweets.in</a></p></div>
+        </div>
+        <div class="map-box reveal">
+          <div class="map-inner">
+            <span>🗺️</span>
+            <p>Unit-4 Market, Bhubaneswar<br/>Odisha – 751001</p>
+            <a href="https://maps.google.com?q=Unit+4+Market+Bhubaneswar+Odisha"
+               target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">🪔 Shyam Sweets</div>
+        <p>Authentic Indian Mithai since 1985</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#home">Home</a><a href="#menu">Menu</a>
+        <a href="#about">About</a><a href="#order">Order</a><a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Shyam Sweets, Bhubaneswar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
